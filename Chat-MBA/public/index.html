@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Badis AI - دردشة ذكية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>باديس AI 🤖</h1>
+      <p>دردشة بسيطة مع نموذج ذكاء اصطناعي محلي — أو ربط API خارجي لاحقاً.</p>
+    </header>
+
+    <main id="chat" aria-live="polite">
+      <!-- رسائل الدردشة تظهر هنا -->
+    </main>
+
+    <form id="inputForm" autocomplete="off" aria-label="نموذج إدخال الرسائل">
+      <input id="prompt" type="text" placeholder="اكتب رسالتك هنا..." required />
+      <button type="submit">إرسال</button>
+    </form>
+
+    <footer>
+      <small>مصنوع بواسطة باديس — يمكنك تفعيل الربط مع API خارجي عبر تعديل server.js</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
